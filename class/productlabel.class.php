@@ -483,7 +483,7 @@ class ProductLabel extends Product
 							if ($record['encoding'] == 'C-128') {
 								$driver->drawCode128($leftMargin, $topMargin + 8, $width, 10, $record['textleft'], true, 'N', 'C');
 							} elseif ($record['encoding'] == 'DATAMATRIX') {
-								$driver->drawDataMatrix($leftMargin + 3, $topMargin + 7, $record['textleft'], 6);
+								$driver->drawDataMatrix($leftMargin + 3, $topMargin + 7, $record['textleft'], 4);
 								$driver->SetXY($leftMargin + 22, $topMargin + 8);
 								$cells = explode('\n', $record['textright']);
 								if (is_array($cells)) {
@@ -511,7 +511,7 @@ class ProductLabel extends Product
 							if ($record['encoding'] == 'C-128') {
 								$driver->drawCode128($leftMargin, $topMargin + 8, $width, 10, $record['textleft'], true, 'N', 'C');
 							} elseif ($record['encoding'] == 'DATAMATRIX') {
-								$driver->drawDataMatrix($leftMargin + 8, $topMargin + 7, $record['textleft'], 6);
+								$driver->drawDataMatrix($leftMargin + 8, $topMargin + 7, $record['textleft'], 4);
 								$driver->SetXY($leftMargin + 28, $topMargin + 8);
 								$cells = explode('\n', $record['textright']);
 								if (is_array($cells)) {
